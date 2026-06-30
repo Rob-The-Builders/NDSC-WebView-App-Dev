@@ -1,0 +1,9 @@
+{
+  "appId": "net.ndscbd.app",
+  "appName": "NDSC",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ndscbd.net",
+    "cleartext": false
+  }
+}

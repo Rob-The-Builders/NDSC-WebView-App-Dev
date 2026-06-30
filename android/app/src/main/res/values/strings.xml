@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NDSC</string>
+    <string name="title_activity_main">NDSC</string>
+    <string name="package_name">net.ndscbd.app</string>
+    <string name="custom_url_scheme">net.ndscbd.app</string>
+</resources>
